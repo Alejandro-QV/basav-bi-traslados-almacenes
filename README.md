@@ -11,7 +11,7 @@ Proyecto académico desarrollado para el curso Base de Datos Avanzadas y Big Dat
 - **Universidad:** Universidad Privada del Norte (UPN)
 - **Carrera:** Ingeniería de Sistemas Computacionales
 - **Versión final:** v1.0-final
-- **Versión de avance anterior:** v0.1-cap-iv
+- **Versión de avance anterior:** v1.0-final
 
 ## Descripción
 
